@@ -1,0 +1,13 @@
+.blog{
+    background-color: aqua;
+}
+
+h2{
+    text-decoration: underline;
+}
+#second-blog{
+    background-color: cadetblue;
+    /* display: none; */
+    visibility: hidden;
+}
+
